@@ -7,3 +7,6 @@
 
 # 2021-04-15
 > * Edited custom key settings for better GUI.
+
+# 2021-04-17
+> * Added AudioManager.
