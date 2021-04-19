@@ -10,3 +10,9 @@
 
 # 2021-04-17
 > * Added AudioManager.
+
+# 2021-04-19
+> * Resized chat font size
+> ## Bug Fixes
+> * Fixed the bug where Rotation 2 for J and L were coded one cell above, making related kicks ineffective.
+> * Fixed Play Again button not working.
