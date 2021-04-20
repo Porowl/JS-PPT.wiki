@@ -16,3 +16,6 @@
 > ## Bug Fixes
 > * Fixed the bug where Rotation 2 for J and L were coded one cell above, making related kicks ineffective.
 > * Fixed Play Again button not working.
+
+# 2021-04-20
+> * init bag for Bubblings are adjusted to be max at 3 colors
