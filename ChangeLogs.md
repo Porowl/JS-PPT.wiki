@@ -19,3 +19,8 @@
 
 # 2021-04-20
 > * init bag for Bubblings are adjusted to be max at 3 colors
+
+# 2021-05-19
+> * Engine changed from HTML5 Canvas to PIXI.js.
+> * Fixed the bug where bubblings might jiggle when it gets pushed up by moving left or right from half cell below the destination.
+> * Adjusted the flow of bubblings for smoother calculation.
